@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Black Portfolio Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#000000',
+            secondary: '#111111',
+            accent: '#22c55e'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-primary text-gray-300 font-sans scroll-smooth">
+
+<!-- ================= HEADER ================= -->
+<header class="fixed w-full bg-secondary shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-2xl font-bold text-white">Black<span class="text-accent">Port</span></h1>
+    <nav class="hidden md:flex space-x-6 text-sm">
+      <a href="#home" class="hover:text-accent">Home</a>
+      <a href="#about" class="hover:text-accent">About</a>
+      <a href="#services" class="hover:text-accent">Services</a>
+      <a href="#project" class="hover:text-accent">Project</a>
+      <a href="#contact" class="hover:text-accent">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ================= HOME ================= -->
+<section id="home" class="h-screen bg-cover bg-center"
+  style="background-image:url('https://images.unsplash.com/photo-1518770660439-4636190af475');">
+  <div class="bg-black bg-opacity-70 h-full flex items-center">
+    <div class="max-w-4xl mx-auto text-center px-4">
+      <h2 class="text-4xl md:text-6xl font-bold text-white mb-4">
+        Professional Black Portfolio
+      </h2>
+      <p class="mb-6 text-gray-300">
+        Modern • Elegant • Powerful Digital Presence
+      </p>
+      <a href="#contact"
+        class="bg-accent text-black px-8 py-3 rounded-full font-semibold hover:bg-green-400 transition">
+        Get Started
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="py-20 max-w-7xl mx-auto px-4">
+  <h3 class="text-3xl font-bold text-center mb-10 text-white">About Us</h3>
+  <div class="grid md:grid-cols-2 gap-8 items-center">
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d"
+         class="rounded-lg shadow-lg">
+    <p class="leading-relaxed">
+      Kami adalah tim profesional yang berfokus pada pengembangan website
+      modern dengan desain elegan, performa tinggi, dan tampilan premium
+      untuk personal branding maupun perusahaan.
+    </p>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section id="services" class="bg-secondary py-20">
+  <div class="max-w-7xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-10 text-white">Services</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-primary p-6 rounded-lg shadow hover:shadow-xl transition">
+        <h4 class="font-bold text-white mb-2">Web Design</h4>
+        <p>Desain UI/UX modern & profesional.</p>
+      </div>
+      <div class="bg-primary p-6 rounded-lg shadow hover:shadow-xl transition">
+        <h4 class="font-bold text-white mb-2">Web Development</h4>
+        <p>Website cepat, aman & scalable.</p>
+      </div>
+      <div class="bg-primary p-6 rounded-lg shadow hover:shadow-xl transition">
+        <h4 class="font-bold text-white mb-2">Branding</h4>
+        <p>Bangun identitas digital yang kuat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES ================= -->
+<section id="features" class="py-20 max-w-7xl mx-auto px-4">
+  <h3 class="text-3xl font-bold text-center mb-10 text-white">Features</h3>
+  <div class="grid md:grid-cols-4 gap-6 text-center">
+    <div class="border border-gray-700 p-6 rounded">Responsive Design</div>
+    <div class="border border-gray-700 p-6 rounded">Clean Code</div>
+    <div class="border border-gray-700 p-6 rounded">Fast Performance</div>
+    <div class="border border-gray-700 p-6 rounded">Modern UI</div>
+  </div>
+</section>
+
+<!-- ================= PROJECT ================= -->
+<section id="project" class="bg-secondary py-20">
+  <div class="max-w-7xl mx-auto px-4">
+    <h3 class="text-3xl font-bold text-center mb-10 text-white">Projects</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" class="rounded-lg">
+      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="rounded-lg">
+      <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58" class="rounded-lg">
+    </div>
+  </div>
+</section>
+
+<!-- ================= TEAM ================= -->
+<section id="team" class="py-20 max-w-7xl mx-auto px-4">
+  <h3 class="text-3xl font-bold text-center mb-10 text-white">Our Team</h3>
+  <div class="grid md:grid-cols-3 gap-6 text-center">
+    <div>
+      <img src="https://randomuser.me/api/portraits/men/32.jpg"
+           class="mx-auto rounded-full mb-3">
+      <p class="font-bold text-white">John Doe</p>
+      <span class="text-sm">Developer</span>
+    </div>
+    <div>
+      <img src="https://randomuser.me/api/portraits/women/45.jpg"
+           class="mx-auto rounded-full mb-3">
+      <p class="font-bold text-white">Jane Smith</p>
+      <span class="text-sm">Designer</span>
+    </div>
+    <div>
+      <img src="https://randomuser.me/api/portraits/men/75.jpg"
+           class="mx-auto rounded-full mb-3">
+      <p class="font-bold text-white">Alex Black</p>
+      <span class="text-sm">Project Manager</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section id="pricing" class="bg-secondary py-20">
+  <h3 class="text-3xl font-bold text-center mb-10 text-white">Pricing</h3>
+  <div class="flex justify-center gap-6 flex-wrap">
+    <div class="bg-primary p-6 rounded-lg text-center w-64">
+      <h4 class="font-bold text-white mb-2">Basic</h4>
+      <p class="text-3xl text-accent">$99</p>
+    </div>
+    <div class="bg-primary p-6 rounded-lg text-center w-64">
+      <h4 class="font-bold text-white mb-2">Premium</h4>
+      <p class="text-3xl text-accent">$199</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section id="testimonials" class="py-20 max-w-4xl mx-auto px-4 text-center">
+  <h3 class="text-3xl font-bold mb-6 text-white">Testimonials</h3>
+  <p class="italic">
+    "Website yang dibuat sangat profesional, modern, dan sesuai dengan brand kami."
+  </p>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section id="faq" class="bg-secondary py-20 max-w-7xl mx-auto px-4">
+  <h3 class="text-3xl font-bold text-center mb-6 text-white">FAQ</h3>
+  <p class="text-center">Pertanyaan umum tentang layanan kami.</p>
+</section>
+
+<!-- ================= BLOG ================= -->
+<section id="blog" class="py-20 max-w-7xl mx-auto px-4">
+  <h3 class="text-3xl font-bold text-center mb-6 text-white">Blog</h3>
+  <p class="text-center">Insight terbaru seputar teknologi dan desain web.</p>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="bg-secondary py-20">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <h3 class="text-3xl font-bold mb-6 text-white">Contact Us</h3>
+    <input class="w-full p-3 mb-3 bg-primary border border-gray-700 rounded" placeholder="Nama">
+    <input class="w-full p-3 mb-3 bg-primary border border-gray-700 rounded" placeholder="Email">
+    <textarea class="w-full p-3 mb-3 bg-primary border border-gray-700 rounded" placeholder="Pesan"></textarea>
+    <button class="bg-accent text-black px-8 py-3 rounded-full font-semibold hover:bg-green-400">
+      Send Message
+    </button>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="bg-black text-center p-4 text-sm">
+  © 2025 BlackPort. All Rights Reserved.
+</footer>
+
+<!-- ================= SCROLL TO TOP ================= -->
+<button id="toTop"
+  class="fixed bottom-6 right-6 bg-accent text-black px-4 py-2 rounded-full hidden shadow-lg">
+  ↑
+</button>
+
+<script>
+  const btn = document.getElementById("toTop");
+  window.addEventListener("scroll", () => {
+    btn.classList.toggle("hidden", window.scrollY < 300);
+  });
+  btn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+</script>
+
+</body>
+</html>
